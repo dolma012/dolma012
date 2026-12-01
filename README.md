@@ -6,7 +6,7 @@ Data Engineer II at Cisco Meraki · AI & Data Platform
 
 <p align="center">
 Data Engineer with <b>2+ years of production experience</b> building <b>agentic AI systems, MCP integrations, and large-scale data pipelines</b>.
-The AI data tools I build are used by <b>1,300+ people</b> across Finance, Sales, and Product, who now query business data directly from Claude, Codex, Slack, and Webex.
+The AI data tools I build are used by <b>1,000+ people</b> across Finance, Sales, and Product, who now query business data directly from Claude, Codex, Slack, and Webex.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ The AI data tools I build are used by <b>1,300+ people</b> across Finance, Sales
 <div align="center">
 <table>
 <tr>
-<td align="center"><h2>1,300+</h2>users adopted my<br>MCP data server</td>
+<td align="center"><h2>1,000+</h2>users adopted my<br>MCP data server</td>
 <td align="center"><h2>15+</h2>production AI<br>use cases</td>
 <td align="center"><h2>&lt;1 day</h2>integration onboarding<br>(was 5–10 days)</td>
 <td align="center"><h2>1 day</h2>data-request turnaround<br>(was 3–5 days)</td>
@@ -30,7 +30,7 @@ The AI data tools I build are used by <b>1,300+ people</b> across Finance, Sales
 
 <h1 align="center"> What I Work On 🚀 </h1>
 
-- **MCP server for enterprise data (1,300+ users):** Designed, built, and deployed a registry-driven FastMCP server with Snowflake natural language-to-SQL, so AI agents in Claude, Codex, Slack, Webex, and internal tools can query business data. Integration onboarding dropped from 5–10 business days to under one day.
+- **MCP server for enterprise data (1,000+ users):** Designed, built, and deployed a registry-driven FastMCP server with Snowflake natural language-to-SQL, so AI agents in Claude, Codex, Slack, Webex, and internal tools can query business data. Integration onboarding dropped from 5–10 business days to under one day.
 - **Full-stack agentic AI platform (15+ production use cases):** Built with React.js, LangGraph, and a runtime data context layer, connecting enterprise data and BI to AI agents for Finance, Sales, and Product. Data-request turnaround went from 3–5 business days to one.
 - **AI observability:** LangSmith tracing for agent execution and LLM calls, plus Prometheus, Grafana, and ELK for metrics, dashboards, and centralized logging.
 - **Production infrastructure:** Docker and Kubernetes on AWS EKS, CI/CD with JFrog Artifactory, automated secrets rotation, and pytest unit, integration, and smoke testing.
