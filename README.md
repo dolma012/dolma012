@@ -1,18 +1,25 @@
-# Profile
-
 <h1 align="center"> Hi, I'm Dona Dolma! </h1>
 
 <h3 align="center">
-Data Engineer at Cisco Meraki working on AI & Data Science Infrastructure
+Data Engineer II at Cisco Meraki · AI & Data Platform
 </h3>
 
 <p align="center">
-Data Engineer with <b>2+ years of production experience</b> building <b>LLM-powered applications, agentic systems, and RAG pipelines</b>. 
-Proven record of shipping <b>multimodal AI assistants, MCP orchestration layers, and GenAI analytics products</b> used company-wide. 
-Experienced in <b>large-scale data engineering</b>, building reliable infrastructure for data-driven AI systems.
+Data Engineer with <b>2+ years of production experience</b> building <b>agentic AI systems, MCP integrations, and large-scale data pipelines</b>.
+I build the infrastructure that brings enterprise data to AI agents, used by <b>1,300+ people</b> across Finance, Sales, and Product.
 </p>
 
-<!-- - Check out my [portfolio](https://noahjpark.github.io/portfolio) -->
+<p align="center">
+<a href="https://www.linkedin.com/in/dhondupdolma9615">LinkedIn</a> ·
+<a href="mailto:dhonupdolma@gmail.com">Email</a>
+</p>
+
+<h1 align="center"> What I Work On 🚀 </h1>
+
+- **MCP server for enterprise data:** Designed, built, and deployed a registry-driven FastMCP server that exposes enterprise data insights to AI agents in Claude, Codex, Slack, Webex, and internal tools. Integration onboarding dropped from 5–10 business days to under one day.
+- **Enterprise agentic AI platform:** Built with LangGraph and a runtime data context layer, running 15+ production use cases and cutting data-request turnaround from 3–5 business days to one.
+- **Production infrastructure:** Docker and Kubernetes on AWS EKS, CI/CD with JFrog Artifactory, automated secrets rotation, pytest automation, and SLO-based monitoring with Prometheus and Grafana.
+- **Data pipelines at scale:** Multi-stage ETL workflows processing 100M+ records a day from 40+ sources at a 99.9% freshness SLA.
 
 <h1 align="center"> Publications & Research 📄 </h1>
 
@@ -23,55 +30,95 @@ Experienced in <b>large-scale data engineering</b>, building reliable infrastruc
 <p align="center">
 🌎 <b>Hydrological Climate Research Study</b><br>
 Published in <i>AGU Water Resources Research</i><br>
-<a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025WR040415?af=R">
-Read the Paper
-</a>
+<a href="https://doi.org/10.1029/2025WR040415">Read the Paper</a>
 </p>
 
 <p align="center">
-During my Data Science Internship in Climate Research, I contributed to a peer-reviewed publication analyzing large-scale environmental and hydrological datasets. My work involved data processing, statistical analysis, and computational modeling to support climate and water resource research.
+During my Data Science internship with the University of Minnesota Climate Adaptation Partnership, I co-authored a peer-reviewed publication. I contributed software development, data curation, validation frameworks, and analysis, and built automated ingestion and validation pipelines for 1TB+ of raw climate data.
+</p>
+
+<p align="center">
+🗺️ <b>Interactive Climate Trends Dashboard</b><br>
+Built with <i>ArcGIS</i><br>
+<a href="https://experience.arcgis.com/experience/65aa7883f5d4419db9983a3fb44870c9">Explore the Dashboard</a>
+</p>
+
+<p align="center">
+An interactive dashboard with county-level map exploration, dynamic data filtering, and downloadable datasets. Stakeholders use it to explore historical climate trends and future projections for environmental assessments and climate adaptation planning.
 </p>
 
 <h1 align="center">Languages and Tools 🛠 </h1>
-<h3 align="center"> 
-  
+<h3 align="center">
+
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-%23323330.svg?style=for-the-badge&logo=typescript&logoColor=%233178C6)
+![Java](https://img.shields.io/badge/java-%23323330.svg?style=for-the-badge&logo=openjdk&logoColor=%23F7DF1E)
+![C++](https://img.shields.io/badge/C++-%23323330.svg?style=for-the-badge&logo=cplusplus&logoColor=%23F7DF1E)
+![C](https://img.shields.io/badge/C-%23323330.svg?style=for-the-badge&logo=c&logoColor=%23F7DF1E)
 ![R](https://img.shields.io/badge/R-%23323330.svg?style=for-the-badge&logo=R&logoColor=skyblue)
 ![Julia](https://img.shields.io/badge/Julia-%23323330.svg?style=for-the-badge&logo=Julia&logoColor=grey)
+
+</h3>
+
+<h3 align="center"> AI & LLM 🤖 </h3>
+<h3 align="center">
+
+![MCP](https://img.shields.io/badge/MCP-%23323330.svg?style=for-the-badge)
+![FastMCP](https://img.shields.io/badge/FastMCP-%23323330.svg?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/langgraph-%23323330.svg?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/langchain-%23323330.svg?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/hugging%20face-%23323330.svg?style=for-the-badge&logo=huggingface&logoColor=%23FFD21E)
+![PyTorch](https://img.shields.io/badge/pytorch-black.svg?style=for-the-badge&logo=pytorch&logoColor=orangered)
+![TensorFlow](https://img.shields.io/badge/tensorflow-%23323330.svg?style=for-the-badge&logo=tensorflow&logoColor=orange)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-3670A0.svg?style=for-the-badge&logo=scikit-learn&logoColor=%23F7DF1E)
+
+</h3>
+
+<h3 align="center"> Backend & APIs ⚙️ </h3>
+<h3 align="center">
+
+![FastAPI](https://img.shields.io/badge/fastapi-%23323330.svg?style=for-the-badge&logo=fastapi&logoColor=%23009688)
+![Node.js](https://img.shields.io/badge/node.js-%23323330.svg?style=for-the-badge&logo=nodedotjs&logoColor=%236DA55F)
+![React](https://img.shields.io/badge/react-%23323330.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![GraphQL](https://img.shields.io/badge/graphql-%23323330.svg?style=for-the-badge&logo=graphql&logoColor=%23E10098)
+![Swagger](https://img.shields.io/badge/openapi%2Fswagger-%23323330.svg?style=for-the-badge&logo=swagger&logoColor=%2385EA2D)
+![Postman](https://img.shields.io/badge/postman-%23323330.svg?style=for-the-badge&logo=postman&logoColor=%23FF6C37)
+![Redis](https://img.shields.io/badge/redis-%23323330.svg?style=for-the-badge&logo=redis&logoColor=%23DC382D)
+
+</h3>
+
+<h3 align="center"> Data 📊 </h3>
+<h3 align="center">
+
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%23323330.svg?style=for-the-badge&logo=mysql&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/C-%23323330.svg?style=for-the-badge&logo=C&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23323330.svg?style=for-the-badge&logo=java&logoColor=%23F7DF1E)
-![C++](https://img.shields.io/badge/C++-%23323330.svg?style=for-the-badge&logo=C&logoColor=%23F7DF1E)
-
-</h3>
-
-<h3 align="center"> Libraries 📚 </h3>
-<h3 align="center"> 
-  
-![pySpark](https://img.shields.io/badge/apachespark-%23323330.svg?style=for-the-badge&logo=apachespark&logoColor=orange)
-![Pytorch](https://img.shields.io/badge/pytorch-black.svg?style=for-the-badge&logo=pytorch&logoColor=orangered)
-![Scikit-learn](https://img.shields.io/badge/scikit-learn-3670A0.svg?style=for-the-badge&logo=scikit-learn&logoColor=%23F7DF1E)
+![Snowflake](https://img.shields.io/badge/snowflake-%23323330.svg?style=for-the-badge&logo=snowflake&logoColor=%2329B5E8)
+![Apache Spark](https://img.shields.io/badge/apachespark-%23323330.svg?style=for-the-badge&logo=apachespark&logoColor=orange)
+![Airflow](https://img.shields.io/badge/airflow-%23323330.svg?style=for-the-badge&logo=apacheairflow&logoColor=%23017CEE)
 ![Pandas](https://img.shields.io/badge/pandas-%23323330.svg?style=for-the-badge&logo=pandas&logoColor=%23F7DF1E)
-![Numpy](https://img.shields.io/badge/numpy-%23323330.svg?style=for-the-badge&logo=numpy&logoColor=%23F7DF1E)
-![Tensorflow](https://img.shields.io/badge/tensorflow-%23323330.svg?style=for-the-badge&logo=tensorflow&logoColor=orange)
+![NumPy](https://img.shields.io/badge/numpy-%23323330.svg?style=for-the-badge&logo=numpy&logoColor=%23F7DF1E)
+![Tableau](https://img.shields.io/badge/tableau-%23323330.svg?style=for-the-badge&logo=tableau&logoColor=%23F7DF1E)
+![ArcGIS](https://img.shields.io/badge/arcgis-%23323330.svg?style=for-the-badge&logo=arcgis&logoColor=%232C7AC3)
 
 </h3>
 
-<h3 align="center"> Cloud and DevOps ☁️ </h3>
-<h3 align="center"> 
+<h3 align="center"> Cloud & DevOps ☁️ </h3>
+<h3 align="center">
 
-![AWS](https://img.shields.io/badge/aws-%23323330.svg?style=for-the-badge&logo=aws&logoColor=orange)
-![Snowflake](https://img.shields.io/badge/snowflake-%23323330.svg?style=for-the-badge&logo=snowflake&logoColor=%23F7DF1E)
-![Tableau](https://img.shields.io/badge/tableau-%23323330.svg?style=for-the-badge&logo=tableau&logoColor=%23F7DF1E)
-![Docker](https://img.shields.io/badge/docker-%23323330.svg?style=for-the-badge&logo=docker&logoColor=%23F7DF1E)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23323330.svg?style=for-the-badge&logo=kubernetes&logoColor=%23F7DF1E)
+![AWS](https://img.shields.io/badge/aws-%23323330.svg?style=for-the-badge&logo=amazonwebservices&logoColor=orange)
+![Docker](https://img.shields.io/badge/docker-%23323330.svg?style=for-the-badge&logo=docker&logoColor=%232496ED)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23323330.svg?style=for-the-badge&logo=kubernetes&logoColor=%23326CE5)
+![JFrog](https://img.shields.io/badge/jfrog%20artifactory-%23323330.svg?style=for-the-badge&logo=jfrog&logoColor=%2340BE46)
+![Prometheus](https://img.shields.io/badge/prometheus-%23323330.svg?style=for-the-badge&logo=prometheus&logoColor=%23E6522C)
+![Grafana](https://img.shields.io/badge/grafana-%23323330.svg?style=for-the-badge&logo=grafana&logoColor=%23F46800)
+![Pytest](https://img.shields.io/badge/pytest-%23323330.svg?style=for-the-badge&logo=pytest&logoColor=%230A9EDC)
 
 </h3>
 
 <h3 align="center">Others 👜 </h3>
-<h3 align="center"> 
-  
+<h3 align="center">
+
 ![Git](https://img.shields.io/badge/github-%23323330.svg?style=for-the-badge&logo=github&logoColor=orange)
 ![JupyterNotebook](https://img.shields.io/badge/jupyter-%23323330.svg?style=for-the-badge&logo=jupyter&logoColor=%23F7DF1E)
 
