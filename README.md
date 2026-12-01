@@ -14,20 +14,6 @@ The AI data tools I build are used by <b>1,000+ people</b> across Finance, Sales
 <a href="mailto:dhonupdolma@gmail.com">Email</a>
 </p>
 
-<h1 align="center"> Impact at a Glance 📈 </h1>
-
-<div align="center">
-<table>
-<tr>
-<td align="center"><h2>1,000+</h2>users adopted my<br>MCP data server</td>
-<td align="center"><h2>15+</h2>production AI<br>use cases</td>
-<td align="center"><h2>&lt;1 day</h2>integration onboarding<br>(was 5–10 days)</td>
-<td align="center"><h2>1 day</h2>data-request turnaround<br>(was 3–5 days)</td>
-<td align="center"><h2>100M+</h2>records processed<br>daily</td>
-</tr>
-</table>
-</div>
-
 <h1 align="center"> What I Work On 🚀 </h1>
 
 - **MCP server for enterprise data (1,000+ users):** Designed, built, and deployed a registry-driven FastMCP server with Snowflake natural language-to-SQL, so AI agents in Claude, Codex, Slack, Webex, and internal tools can query business data. Integration onboarding dropped from 5–10 business days to under one day.
