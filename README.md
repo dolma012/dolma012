@@ -6,7 +6,7 @@ Data Engineer II at Cisco Meraki · AI & Data Platform
 
 <p align="center">
 Data Engineer with <b>2+ years of production experience</b> building <b>agentic AI systems, MCP integrations, and large-scale data pipelines</b>.
-I build the infrastructure that brings enterprise data to AI agents, used by <b>1,300+ people</b> across Finance, Sales, and Product.
+The AI data tools I build are used by <b>1,300+ people</b> across Finance, Sales, and Product, who now query business data directly from Claude, Codex, Slack, and Webex.
 </p>
 
 <p align="center">
@@ -14,11 +14,26 @@ I build the infrastructure that brings enterprise data to AI agents, used by <b>
 <a href="mailto:dhonupdolma@gmail.com">Email</a>
 </p>
 
+<h1 align="center"> Impact at a Glance 📈 </h1>
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><h2>1,300+</h2>users adopted my<br>MCP data server</td>
+<td align="center"><h2>15+</h2>production AI<br>use cases</td>
+<td align="center"><h2>&lt;1 day</h2>integration onboarding<br>(was 5–10 days)</td>
+<td align="center"><h2>1 day</h2>data-request turnaround<br>(was 3–5 days)</td>
+<td align="center"><h2>100M+</h2>records processed<br>daily</td>
+</tr>
+</table>
+</div>
+
 <h1 align="center"> What I Work On 🚀 </h1>
 
-- **MCP server for enterprise data:** Designed, built, and deployed a registry-driven FastMCP server that exposes enterprise data insights to AI agents in Claude, Codex, Slack, Webex, and internal tools. Integration onboarding dropped from 5–10 business days to under one day.
-- **Enterprise agentic AI platform:** Built with LangGraph and a runtime data context layer, running 15+ production use cases and cutting data-request turnaround from 3–5 business days to one.
-- **Production infrastructure:** Docker and Kubernetes on AWS EKS, CI/CD with JFrog Artifactory, automated secrets rotation, pytest automation, and SLO-based monitoring with Prometheus and Grafana.
+- **MCP server for enterprise data (1,300+ users):** Designed, built, and deployed a registry-driven FastMCP server with Snowflake natural language-to-SQL, so AI agents in Claude, Codex, Slack, Webex, and internal tools can query business data. Integration onboarding dropped from 5–10 business days to under one day.
+- **Full-stack agentic AI platform (15+ production use cases):** Built with React.js, LangGraph, and a runtime data context layer, connecting enterprise data and BI to AI agents for Finance, Sales, and Product. Data-request turnaround went from 3–5 business days to one.
+- **AI observability:** LangSmith tracing for agent execution and LLM calls, plus Prometheus, Grafana, and ELK for metrics, dashboards, and centralized logging.
+- **Production infrastructure:** Docker and Kubernetes on AWS EKS, CI/CD with JFrog Artifactory, automated secrets rotation, and pytest unit, integration, and smoke testing.
 - **Data pipelines at scale:** Multi-stage ETL workflows processing 100M+ records a day from 40+ sources at a 99.9% freshness SLA.
 
 <h1 align="center"> Publications & Research 📄 </h1>
@@ -68,6 +83,7 @@ An interactive dashboard with county-level map exploration, dynamic data filteri
 ![FastMCP](https://img.shields.io/badge/FastMCP-%23323330.svg?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/langgraph-%23323330.svg?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-%23323330.svg?style=for-the-badge&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/langsmith-%23323330.svg?style=for-the-badge&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/hugging%20face-%23323330.svg?style=for-the-badge&logo=huggingface&logoColor=%23FFD21E)
 ![PyTorch](https://img.shields.io/badge/pytorch-black.svg?style=for-the-badge&logo=pytorch&logoColor=orangered)
 ![TensorFlow](https://img.shields.io/badge/tensorflow-%23323330.svg?style=for-the-badge&logo=tensorflow&logoColor=orange)
@@ -112,6 +128,7 @@ An interactive dashboard with county-level map exploration, dynamic data filteri
 ![JFrog](https://img.shields.io/badge/jfrog%20artifactory-%23323330.svg?style=for-the-badge&logo=jfrog&logoColor=%2340BE46)
 ![Prometheus](https://img.shields.io/badge/prometheus-%23323330.svg?style=for-the-badge&logo=prometheus&logoColor=%23E6522C)
 ![Grafana](https://img.shields.io/badge/grafana-%23323330.svg?style=for-the-badge&logo=grafana&logoColor=%23F46800)
+![ELK](https://img.shields.io/badge/ELK-%23323330.svg?style=for-the-badge&logo=elastic&logoColor=%23005571)
 ![Pytest](https://img.shields.io/badge/pytest-%23323330.svg?style=for-the-badge&logo=pytest&logoColor=%230A9EDC)
 
 </h3>
